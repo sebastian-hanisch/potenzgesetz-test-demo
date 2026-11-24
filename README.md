@@ -46,7 +46,7 @@ Alle Reihen mit festen Zufalls-Seeds (`SERIES_SEED` 100000 und aufwärts): 10 St
 
 ## Ehrliche Grenzen
 
-- **Die Schnellstart-Szenarien sind einzelne Läufe, und der Zufalls-Seed 19 ist gewählt.** Ich habe die Seeds 1 bis 40 durchgesehen und einen genommen, bei dem alle fünf Szenarien den häufigen Ausgang zeigen; bei anderen Seeds weichen sie ab (zum Beispiel wird das exakte Potenzgesetz bei Seed 35 verworfen). Wie oft welcher Ausgang eintritt, zeigen die Messreihen, nicht die Szenarien.
+- **Die Schnellstart-Szenarien sind einzelne Läufe, und der Zufalls-Seed 19 ist gewählt.** Die Seeds 1 bis 40 wurden durchgesehen und einer genommen, bei dem alle fünf Szenarien den häufigen Ausgang zeigen; bei anderen Seeds weichen sie ab (zum Beispiel wird das exakte Potenzgesetz bei Seed 35 verworfen). Wie oft welcher Ausgang eintritt, zeigen die Messreihen, nicht die Szenarien.
 - **Die Messreihen sind klein.** Je Quelle 10 Stichproben (Schritte von 10 Prozentpunkten), für die Trennschärfe 20 je Größe (Schritte von 5), der Bootstrap hat 20 Wiederholungen (der p-Wert ist auf 0,05 genau abgestuft). Die Prozentzahlen sind Größenordnungen, keine genauen Fehlerraten.
 - **Nicht verworfen heißt nicht bewiesen.** Mit wenigen Werten bleibt auch ein falsches Potenzgesetz unentdeckt (Log-Normal, n = 1 000: nicht verworfen, Vergleich unentschieden), und umgekehrt verwirft der Test ein echtes Potenzgesetz in etwa jedem zehnten Fall.
 - **Der Vuong-Test passt hier nur grob.** Er setzt zwei nicht verschachtelte Modelle voraus; eine Log-Normal-Verteilung mit sehr großer Streuung nähert ein Potenzgesetz an (die Anpassung findet bei exakten Potenzgesetz-Daten Streuungen von etwa 4 bis über 100). Wie weit das die Fehlerquote des Vergleichs verändert, ist nicht untersucht.
